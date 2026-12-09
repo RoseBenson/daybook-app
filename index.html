@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src data:; connect-src 'none'; base-uri 'none'; form-action 'none'">
+<meta name="color-scheme" content="light dark">
+<title>Daybook: compliance checks for small venues</title>
+<meta name="description" content="Daily and periodic safety checks, temperature logs, an incident book, certificates and training, and an audit-ready report for pubs, cafes, gyms and halls. Everything stays in your browser.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230b110e'/%3E%3Cpath d='M8 16.5l5.5 5.5L24 10' fill='none' stroke='%233dffa8' stroke-width='3.2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+<meta name="theme-color" content="#eef1ef" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0a0e0c" media="(prefers-color-scheme: dark)">
+<link rel="stylesheet" href="src/style.css?v=4">
+</head>
+<body>
+<a class="skip" href="#main">Skip to the content</a>
+<div class="shell">
+  <aside class="side">
+    <a class="brand" href="#/"><svg class="mark" viewBox="0 0 32 32" aria-hidden="true" focusable="false"><rect class="m1" x="1" y="1" width="14" height="14" rx="3"/><rect class="m2" x="17" y="1" width="14" height="14" rx="3"/><rect class="m3" x="1" y="17" width="14" height="14" rx="3"/><rect class="m4" x="17" y="17" width="14" height="14" rx="3"/><path d="M8 16.5l5.5 5.5L24 10"/></svg>Daybook</a>
+    <div id="venuecard"></div>
+    <nav aria-label="Main"><ul id="nav"></ul></nav>
+    <div id="tools"></div>
+  </aside>
+  <div class="content">
+    <main id="main" class="wrap" tabindex="-1"><noscript><p>Daybook needs JavaScript. It runs entirely in your browser and sends nothing anywhere.</p></noscript></main>
+    <footer class="wrap foot">
+      <p>Your records are stored only in this browser. Nothing is uploaded. <a href="#/settings">Back them up</a> regularly.</p>
+      <p>Daybook helps you keep records. It is not legal advice, and the starter checks are not a substitute for your own risk assessments. <a href="#/about">About and limits</a></p>
+    </footer>
+  </div>
+</div>
+<div id="live" class="sr" role="status" aria-live="polite"></div>
+<script type="module" src="src/app.js"></script>
+</body>
+</html>
